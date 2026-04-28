@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hyo Hwan & Patri</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin:0;
+  font-family: 'Inter', sans-serif;
+  background:#F8F7F3;
+  color:#2F3E34;
+}
+
+h1,h2,h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+section {
+  padding:60px 20px;
+  max-width:900px;
+  margin:auto;
+  text-align:center;
+}
+
+.hero {
+  height:100vh;
+  background:url('foto1.jpg') center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:white;
+  position:relative;
+}
+
+.hero::after {
+  content:'';
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.3);
+}
+
+.hero-content {
+  position:relative;
+  z-index:2;
+}
+
+button {
+  background:#7A9D7B;
+  color:white;
+  border:none;
+  padding:12px 20px;
+  margin-top:15px;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+.card {
+  background:white;
+  padding:30px;
+  border-radius:10px;
+  margin-top:20px;
+}
+
+img {
+  width:100%;
+  border-radius:10px;
+}
+
+.small {
+  font-size:0.9em;
+  opacity:0.8;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Hyo Hwan & Patri</h1>
+    <h2>26 · 09 · 2026</h2>
+    <p>Finca Siempreverde · Murcia</p>
+    <a href="#rsvp"><button>Confirmar asistencia</button></a>
+  </div>
+</section>
+
+<!-- BIENVENIDA -->
+<section>
+  <h2>¡Nos casamos!</h2>
+  <p contenteditable="true">
+    Y lo que más ilusión nos hace es celebrarlo con vosotros.
+    Preparad ganas de reír, brindar y bailar…
+    porque promete ser un día inolvidable.
+  </p>
+</section>
+
+<!-- FOTO -->
+<section>
+  <img src="foto2.jpg">
+</section>
+
+<!-- EVENTO -->
+<section>
+  <h2>El gran día</h2>
+  <p contenteditable="true">
+    El 26 de septiembre de 2026 nos reuniremos en la Finca Siempreverde (Murcia)
+    para celebrar nuestro amor rodeados de las personas que más queremos.
+  </p>
+</section>
+
+<!-- HORARIO -->
+<section>
+  <h2>Horario</h2>
+  <div class="card">
+    <p>17:30 — Ceremonia</p>
+    <p>19:00 — Cóctel</p>
+    <p>21:00 — Cena</p>
+    <p>23:30 — Fiesta</p>
+  </div>
+</section>
+
+<!-- UBICACIÓN -->
+<section>
+  <h2>Ubicación</h2>
+  <p>Finca Siempreverde · Murcia</p>
+  <a href="https://www.google.com/maps/search/finca+siempreverde+murcia" target="_blank">
+    <button>Cómo llegar</button>
+  </a>
+</section>
+
+<!-- ALOJAMIENTO -->
+<section>
+  <h2>Alojamiento</h2>
+  <p contenteditable="true">Aquí podrás añadir hoteles y enlaces.</p>
+</section>
+
+<!-- RSVP -->
+<section id="rsvp">
+  <h2>Confirmación</h2>
+  <p>Tu respuesta es muy importante para nosotros</p>
+  <a href="#" target="_blank">
+    <button>Confirmar asistencia</button>
+  </a>
+  <p class="small">*Conectar con Google Forms</p>
+</section>
+
+<!-- MENÚ -->
+<section>
+  <h2>Menú</h2>
+  <div class="card">
+    <p>Normal</p>
+    <p>Vegetariano</p>
+    <p>Vegano</p>
+    <p>Sin gluten</p>
+    <p contenteditable="true">Indícanos alergias o intolerancias</p>
+  </div>
+</section>
+
+<!-- MÚSICA -->
+<section>
+  <h2>Música</h2>
+  <p>Añade tu canción favorita</p>
+  <a href="#" target="_blank">
+    <button>Añadir canción</button>
+  </a>
+</section>
+
+<!-- FOTOS -->
+<section>
+  <h2>Fotos</h2>
+  <p>Sube aquí tus fotos del evento</p>
+  <a href="#" target="_blank">
+    <button>Subir fotos</button>
+  </a>
+</section>
+
+<!-- DRESS CODE -->
+<section>
+  <h2>Dress code</h2>
+  <p>Elegante · tonos neutros y naturales</p>
+</section>
+
+<!-- HASHTAG -->
+<section>
+  <h2>#BodaHyoPatri</h2>
+</section>
+
+<!-- CONTACTO -->
+<section>
+  <h2>Contacto</h2>
+  <p contenteditable="true">Añade aquí vuestro teléfono o email</p>
+</section>
+
+</body>
+</html>
